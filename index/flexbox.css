@@ -1,0 +1,14 @@
+.box{
+    background-color: blanchedalmond;
+    margin:10px;
+    display: flex;
+    gap:5px;
+    padding:8px 5px 8px 5px;
+    
+}
+.conatiner{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items:right;
+justify-content: center;
+}

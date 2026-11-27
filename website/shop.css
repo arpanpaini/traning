@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+  background-color: rgb(147, 128, 128);
+  margin: 0px;
+}
+.navbar {
+  background-color: rgb(55, 2, 65);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  
+}
+.nav-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 18px;
+  width: 50%;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+text-decoration: none;
+transition: background-color 0.3 ease;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size:26px;
+}
+.products{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+#smartpone
+{
+    border: 10  px solid rgb(1, 0, 0);
+}
+h1{
+   text-shadow: 0 0 5px  white;
+}
+
+.nav-links:hover{
+    background-color:white;
+
+}
